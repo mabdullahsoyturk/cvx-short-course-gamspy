@@ -1,0 +1,6 @@
+CVXPY short course in GAMSPy
+
+The models in this repository are derived from the CVXPY short course
+(https://github.com/cvxgrp/cvx_short_course), licensed under the Apache License, Version 2.0.
+The original files were modified: the CVXPY models were rewritten for GAMSPy, plots and prose were left out, and the
+random data drawn by the notebooks was stored in data/.

@@ -1,0 +1,486 @@
+{
+  "models/dcp/trade_off_curves.py": {
+    "source": "book/docs/dcp/notebooks/trade_off_curves.ipynb",
+    "kind": "executed",
+    "note": "Every ninth of the 100 upstream values of gamma.",
+    "expected": {
+      "objective": 16.02656814375494,
+      "objectives": [
+        12.617350099884176,
+        12.618297228306272,
+        12.621622416007868,
+        12.633293327321837,
+        12.674217146505628,
+        12.817230602510342,
+        13.311020556864738,
+        14.941774004712132,
+        19.397364387491532,
+        26.148593132407854,
+        28.603865783783906,
+        28.603865783777238
+      ]
+    }
+  },
+  "models/python_intro/cvxprob.py": {
+    "source": "book/docs/python_intro/notebooks/cvxprob.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 1e-05,
+    "expected": {
+      "objective": 6.229863242055658,
+      "x": [
+        0.1849388766743322,
+        0.42508934954776256,
+        2.4099395675529856e-10,
+        4.2100100882110625e-12,
+        5.945134476730618e-12,
+        0.1680424745955505,
+        4.712132735395081e-12
+      ],
+      "lower_bound_duals": [
+        2.415371736818298e-10,
+        5.782843257618391e-11,
+        0.4282704998556267,
+        4.441050244157054,
+        2.453548680451262,
+        1.5963344359435582e-10,
+        3.2415971719437957
+      ]
+    }
+  },
+  "models/test.py": {
+    "source": "test.py",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "atol": 1e-05,
+    "expected": {
+      "objective": 19.831263706652546,
+      "x": [
+        2.6105637923024886e-12,
+        0.0285112419603746,
+        7.246376233097457e-12,
+        9.276578820302643e-12,
+        2.1160577879125665e-12,
+        0.1492850043814326,
+        4.810953024145859e-11,
+        2.676971868409439e-12,
+        0.2467186493697961,
+        0.5782241466032256,
+        1.7206624781224827e-12,
+        0.0010124423145649254,
+        1.235518910880781e-12,
+        0.2267674679055242,
+        3.3991286954991324e-13,
+        1.4701108270988098e-12,
+        1.0557857236721997e-11,
+        1.5220165180240919e-12,
+        4.827720140274515e-12,
+        1.1541817731329896e-12
+      ]
+    }
+  },
+  "models/exercises/ex_13_20_risk_parity.py": {
+    "source": "book/docs/exercises/notebooks/13.20.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "The upstream notebook gives the data but no solution; the reference is an independent CVXPY model.",
+    "expected": {
+      "objective": 1.6495471826287074,
+      "weights": [
+        0.13765290686100615,
+        0.11336268656534486,
+        0.4758825101583082,
+        0.27310189641534083
+      ],
+      "contributions": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "models/exercises/ex_13_21_rebalancing.py": {
+    "source": "book/docs/exercises/notebooks/13.21.ipynb",
+    "kind": "derived",
+    "rtol": 0.0001,
+    "atol": 1e-05,
+    "note": "The upstream notebook gives the data but no solution; the reference is an independent CVXPY model. Returns drawn once with seed 0.",
+    "expected": {
+      "target_objective": 1.0158122237362148,
+      "target": [
+        0.21091914760249658,
+        0.28526107823425967,
+        0.053669475384658494,
+        0.31610258733041136,
+        0.13404771144817393
+      ],
+      "no_trade_fraction": [
+        0.21,
+        0.38
+      ],
+      "final_weights": [
+        [
+          0.21618644478294732,
+          0.29088262656140057,
+          0.06501410617298327,
+          0.29948976005978545,
+          0.12842706242288354
+        ],
+        [
+          0.24076139774744243,
+          0.29547696454807354,
+          0.04997831190287957,
+          0.30254366097337315,
+          0.1112396648282313
+        ]
+      ]
+    }
+  },
+  "models/exercises/ex_13_22_multiple_risk_models.py": {
+    "source": "book/docs/exercises/notebooks/13.22.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "The upstream notebook gives the data but no solution; the reference is an independent CVXPY model.",
+    "expected": {
+      "objective": 0.12188077797553921,
+      "worst_case_risk": 0.12188056339608135
+    }
+  },
+  "models/exercises/ex_13_3_simple_portfolio.py": {
+    "source": "book/docs/exercises/notebooks/13.3.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "The upstream notebook gives the data but no solution; the reference is an independent CVXPY model. Every 14th of the 128 values of gamma.",
+    "expected": {
+      "risk_uniform": 0.006066985605197774,
+      "risk_unconstrained": 0.00018317763139592252,
+      "risk_long_only": 0.0011482743118882421,
+      "risk_short_limit": 0.00026233282115381177,
+      "curve_long_only": [
+        0.12280085310975529,
+        0.10816402250592061,
+        0.08644872380249652,
+        0.0624757592256789,
+        0.02417177879604715,
+        0.005270979010643296,
+        0.0011494073111519528,
+        0.0002506435701670671,
+        5.465618512947946e-05,
+        1.1918486714943791e-05
+      ],
+      "curve_short_limit": [
+        0.1783978754222532,
+        0.15412491243301002,
+        0.12006867902652682,
+        0.08846872380230474,
+        0.05891209946096965,
+        0.030120286836381457,
+        0.007205218835437438,
+        0.0015711941477366354,
+        0.0003426198573928511,
+        7.471283345154863e-05
+      ]
+    }
+  },
+  "models/exercises/ex_16_9_energy_storage.py": {
+    "source": "book/docs/exercises/notebooks/16.9.ipynb",
+    "kind": "derived",
+    "note": "The upstream notebook gives the data but no solution; the reference is an independent CVXPY model. The text asks for C = D = 3, the code cell sets C = D = 5; both are solved. Every third of the 31 capacities.",
+    "expected": {
+      "cost_code": 378.1486119564615,
+      "cost_text": 379.4109769939163,
+      "curve_1": [
+        459.69279067290057,
+        425.99438379189337,
+        401.93436304929673,
+        391.57992237226256,
+        391.2912214671906,
+        391.291221468068,
+        391.29122146773136,
+        391.2912214673663,
+        391.29122146721835,
+        391.29122146717214,
+        391.29122146716895
+      ],
+      "curve_3": [
+        459.6927906729006,
+        424.4613732490585,
+        390.41022814063626,
+        358.67910017414727,
+        331.0086823366371,
+        307.7723279965983,
+        289.7771872146623,
+        277.2523241769502,
+        270.05213462073857,
+        267.9530232874073,
+        267.95302328663547
+      ]
+    }
+  },
+  "models/exercises/ex_17_3_flux_balance.py": {
+    "source": "book/docs/exercises/notebooks/17.3.ipynb",
+    "kind": "derived",
+    "note": "The upstream notebook gives the data but no solution; the reference is an independent CVXPY model.",
+    "expected": {
+      "objective": 13.54999999998955,
+      "essential": [
+        1,
+        9
+      ],
+      "synthetic_lethal": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "models/exercises/ex_3_20_vehicle_speed.py": {
+    "source": "book/docs/exercises/notebooks/3.20.ipynb",
+    "kind": "derived",
+    "rtol": 1e-06,
+    "note": "The upstream notebook gives the data but no solution; the reference is an independent CVXPY model.",
+    "expected": {
+      "objective": 2617.825193554074
+    }
+  },
+  "models/exercises/dcp_analysis.py": {
+    "source": "book/docs/exercises/notebooks/DCP_analysis.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "atol": 1e-05,
+    "note": "Closed forms; the notebook states the problems without a solution. Bonus 1 is a minimisation in the text (unbounded) and a maximisation in the code; the code version is used. The infimum of bonus 2 is not attained in x.",
+    "expected": {
+      "problem_1": 1.0,
+      "problem_2": 2.4,
+      "problem_3": 1.367544467966324,
+      "problem_4": 0.0,
+      "problem_5": 2.281199574322962,
+      "bonus_1": -1.0,
+      "bonus_2": -10.078616614583996
+    }
+  },
+  "models/exercises/lasso.py": {
+    "source": "book/docs/exercises/notebooks/Lasso.ipynb",
+    "kind": "derived",
+    "rtol": 1e-05,
+    "note": "The upstream notebook gives the data but no solution; the reference is an independent CVXPY model. Ridge by the normal equations. LASSO for gamma = 1 and four of the 30 grid values.",
+    "expected": {
+      "ridge": 57974.390834647296,
+      "ridge_error": 245.5734822610756,
+      "lasso": [
+        1905.6748188183967,
+        150.2067754401858,
+        1625.9120856162945,
+        17576.353075081068,
+        189124.17460121866
+      ]
+    }
+  },
+  "models/exercises/hello_world.py": {
+    "source": "book/docs/exercises/notebooks/hello_world.ipynb",
+    "kind": "derived",
+    "atol": 0.0001,
+    "note": "Closed form (the slope of |x| dominates at 0); CVXPY gives -4.472136.",
+    "expected": {
+      "objective": -4.47213595499958,
+      "x": 0.0,
+      "y": 5.0
+    }
+  },
+  "models/exercises/sum_k_largest.py": {
+    "source": "book/docs/exercises/notebooks/sum_k_largest.ipynb",
+    "kind": "executed",
+    "note": "Value of the notebook's own check with the built-in sum_largest atom.",
+    "expected": {
+      "objective": 89.24727955495013
+    }
+  },
+  "models/applications/huber_regression.py": {
+    "source": "book/docs/applications/notebooks/huber_regression.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "note": "Five of the 50 upstream values of p.",
+    "expected": {
+      "least_squares": [
+        11.972100639891302,
+        282.1322900407778,
+        460.9079077108199,
+        541.5445105878398,
+        592.8036003338148
+      ],
+      "prescient": [
+        11.972100639891302,
+        12.184733676475988,
+        11.892180276612857,
+        11.79488918918968,
+        12.072409485386608
+      ],
+      "huber": [
+        135.69465833731522,
+        2698.2065039210047,
+        6424.755116008661,
+        8738.554014784266,
+        12695.36154596122
+      ],
+      "error_least_squares": [
+        0.016366224004081588,
+        0.40059489916432917,
+        0.7238792680228744,
+        0.719846170384825,
+        0.9230928448969486
+      ],
+      "error_prescient": [
+        0.016366224004081588,
+        0.01591141347368994,
+        0.015569328430190165,
+        0.016407364711068934,
+        0.0156662566671376
+      ]
+    }
+  },
+  "models/applications/model_fitting.py": {
+    "source": "book/docs/applications/notebooks/model_fitting.ipynb",
+    "kind": "executed",
+    "rtol": 1e-06,
+    "note": "Every eleventh of the 100 upstream values of lambda.",
+    "expected": {
+      "objectives": [
+        0.3780112511648134,
+        0.3907757039179782,
+        0.4194087228748628,
+        0.4677654221959876,
+        0.5262990855480623,
+        0.5893153674564917,
+        0.6674470448425753,
+        0.6768585467364555,
+        0.6768585467349674,
+        0.6768585467352493
+      ]
+    }
+  },
+  "models/applications/optimal_ad.py": {
+    "source": "book/docs/applications/notebooks/optimal_ad.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objective": 42943.02650327106
+    }
+  },
+  "models/applications/portfolio_optimization.py": {
+    "source": "book/docs/applications/notebooks/portfolio_optimization.ipynb",
+    "kind": "executed",
+    "rtol": 1e-06,
+    "note": "Every eleventh (long only) or 33rd (leverage limits) of the 100 upstream values of gamma.",
+    "expected": {
+      "long_only": [
+        2.2358273069296435,
+        2.065384205865982,
+        1.6341700110772015,
+        1.2510088555256098,
+        0.814868010951951,
+        0.15948522113202535,
+        -1.8690854166741462,
+        -9.094581907851083,
+        -35.04363660746419,
+        -128.29468607464054
+      ],
+      "leverage": [
+        [
+          2.2358273069251053,
+          1.2510088555068688,
+          -1.8690854166762314,
+          -128.294686072014
+        ],
+        [
+          3.1366494787689363,
+          1.4831211869318002,
+          -1.7055272437264957,
+          -118.95936920797328
+        ],
+        [
+          4.755096754154763,
+          1.6053070407735532,
+          -1.7055272437264943,
+          -118.95936920797324
+        ]
+      ],
+      "bounded_risk": [
+        1.885386279693219,
+        2.2551824694099247,
+        2.521453567820085
+      ]
+    }
+  },
+  "models/applications/portfolio_factor_model.py": {
+    "source": "book/docs/applications/notebooks/portfolio_optimization.ipynb",
+    "kind": "executed",
+    "rtol": 1e-06,
+    "expected": {
+      "objective": 4.034590096966302,
+      "objective_dense": 4.034590096941864
+    }
+  },
+  "models/applications/quantile_regression.py": {
+    "source": "book/docs/applications/notebooks/quantile_regression.ipynb",
+    "kind": "executed",
+    "expected": {
+      "objectives": [
+        8.26530715512575,
+        19.196969514847122,
+        8.211032596716901
+      ]
+    }
+  },
+  "models/applications/worst_case_analysis.py": {
+    "source": "book/docs/applications/notebooks/worst_case_analysis.ipynb",
+    "kind": "executed",
+    "rtol": 1e-05,
+    "expected": {
+      "nominal_risk": 0.028525530001849236,
+      "worst_case_risk": 0.1781009847429113
+    }
+  },
+  "models/intro/control.py": {
+    "source": "book/docs/intro/notebooks/control.ipynb",
+    "kind": "executed",
+    "note": "The saved notebook output, 2515.656, comes from a looser solve; Clarabel at 1e-10 gives this value.",
+    "expected": {
+      "objective": 2515.8199219113535
+    }
+  },
+  "models/intro/svm.py": {
+    "source": "book/docs/intro/notebooks/SVM.ipynb",
+    "kind": "executed",
+    "rtol": 1e-06,
+    "note": "Every ninth of the 100 upstream values of lambda.",
+    "expected": {
+      "objectives": [
+        0.8435100161211486,
+        0.8460505280939125,
+        0.849785596713829,
+        0.8552784551041193,
+        0.8629441371302158,
+        0.8732324664716044,
+        0.8865648353933575,
+        0.9036706845708561,
+        0.92478747564697,
+        0.9487720203531271,
+        0.9724898027557516,
+        0.97400000000099
+      ]
+    }
+  }
+}
